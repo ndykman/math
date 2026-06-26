@@ -67,7 +67,7 @@
 (define-runtime-path libmpfr-so
   (case (system-type)
     [(macosx) '(so "libmpfr.4.dylib")]
-    [(windows) '(so "libmpfr-4.dll")]
+    [(windows) '(so "mpfr-6.dll")]
     [else '(so "libmpfr")]))
 
 (define mpfr-lib (ffi-lib libmpfr-so '("6" "4" "1" "") #:fail (λ () #f)))

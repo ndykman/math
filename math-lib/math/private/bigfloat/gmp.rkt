@@ -26,7 +26,7 @@
 (define-runtime-path libgmp-so 
   (case (system-type)
     [(macosx) '(so "libgmp.10.dylib")]
-    [(windows) '(so "libgmp-10.dll")]
+    [(windows) '(so "gmp-10.dll")]
     [else '(so "libgmp")]))
 
 (define gmp-lib (ffi-lib libgmp-so '("10" "3" "") #:fail (λ () #f)))
